@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HR Employee Leave Management Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>HR Employee Leave Management Tool</h1>
+
+    <input type="text" id="employeeName" placeholder="Employee Name">
+
+    <select id="leaveStatus">
+        <option value="Pending">Pending</option>
+        <option value="Approved">Approved</option>
+        <option value="Rejected">Rejected</option>
+    </select>
+
+    <button onclick="addLeave()">Apply Leave</button>
+
+    <h3>Filter by Employee</h3>
+    <input type="text" id="filterName" placeholder="Enter Employee Name" onkeyup="filterEmployee()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Employee Name</th>
+                <th>Leave Status</th>
+            </tr>
+        </thead>
+        <tbody id="leaveList"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
